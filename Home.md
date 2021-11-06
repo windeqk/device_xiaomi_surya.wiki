@@ -1,6 +1,14 @@
-### I actually working on this.
-
+# It's Wiki about Surya
 Welcome to the device_xiaomi_surya wiki!
+Here you can read about this interesting phone.
 
-* https://github.com/windeqk/device_xiaomi_surya/wiki/example-page#lorem-ipsum
-* https://github.com/windeqk/device_xiaomi_surya/wiki/example-page#lorem-ipsum
+This Wiki is still in [WiP](https://en.wikipedia.org/wiki/Work_in_process), you've been warned!
+
+## Other langs
+* [Polish-WiP](https://en.m.wikipedia.org/wiki/HTTP_404)
+
+## Table of content
+* [Specs](github.com/windeqk/device_xiaomi_surya/wiki/specs_en)
+* [Developent](https://github.com/windeqk)
+* [Guides](https://github.com/windeqk)
+* [Curiosities](https://github.com/windeqk)
