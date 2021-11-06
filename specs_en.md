@@ -26,6 +26,7 @@ Battery | Non-removable Li-Po 6000/5160 mAh
 Display | 1080 x 2400 pixels, 6.67 inches (~395 ppi pixel density)
 
 ### Cameras
+ Syntax | Description 
 -----------:|:-------------------------
 Module      | Quad camera
 Main (wide) cam | 64MP, f/1.9, 1/1.73", 0.8µm, PDAF
@@ -61,22 +62,27 @@ Pixel size
 
 
 ### Body
+Syntax      | Description 
 -----------:|:-------------------------
 Lorem Ipsum | Lorem Ipsum
 
 ### Comms
+Syntax      | Description 
 -----------:|:-------------------------
 Lorem Ipsum | Lorem Ipsum
 
 ### Sound
+Syntax      | Description 
 -----------:|:-------------------------
 Lorem Ipsum | Lorem Ipsum
 
 ### GSM and etc
+Syntax      | Description 
 -----------:|:-------------------------
 Lorem Ipsum | Lorem Ipsum
 
 ### OS
+Syntax      | Description 
 ----------:|:-------------------------
 Shipped OS | Android 10 MIUI 12
 Up to      | Android 11 MIUI 12.5.x

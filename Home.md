@@ -2,7 +2,7 @@
 Welcome to the device_xiaomi_surya wiki!
 Here you can read about this interesting phone.
 
-This Wiki is still in [WiP](https://en.wikipedia.org/wiki/Work_in_process), you've been warned!
+> This Wiki is still in [WiP](https://en.wikipedia.org/wiki/Work_in_process), you've been warned!
 
 ## Other langs
 * [Polish-WiP](https://en.m.wikipedia.org/wiki/HTTP_404)
