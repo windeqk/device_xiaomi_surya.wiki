@@ -3,13 +3,6 @@
 | Header | Title |
 | Paragraph | Text |
 
-```
-{
-  "firstName": "John",
-  "lastName": "Smith",
-  "age": 25
-}
-```
 
 Here's a sentence with a footnote. [^1]
 
@@ -17,7 +10,8 @@ Here's a sentence with a footnote. [^1]
 
 ### My Great Heading {#custom-id}
 
-	- [x] Write the press release
+
+- [x] Write the press release
 - [ ] Update the website
 - [ ] Contact the media
 
