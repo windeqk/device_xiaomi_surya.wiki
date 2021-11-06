@@ -7,6 +7,7 @@ Both devices were announced and released September 2020.
 ## Table with specs
 
 ### Platform
+ Syntax | Description 
 -------:|:-------------------------
 Board   | sm6150 
 SoC     | Qualcomm SM7150-AC Snapdragon 732G
@@ -15,14 +16,20 @@ GPU     | Adreno 618 @ 800MHz
 Architecture | aarm64
 
 ### Memory
+ Syntax | Description 
+-----------:|:-------------------------
 Memory  | 6/8 GB RAM (LPDDR4X)
 Storage | 64/128 GB (UFS 2.1)
 Card slot | microSDXC up to 256GB (uses shared SIM slot)
 
 ### Battery and charging
+ Syntax | Description 
+-----------:|:-------------------------
 Battery | Non-removable Li-Po 6000/5160 mAh
 
 ### Display
+ Syntax | Description 
+-----------:|:-------------------------
 Display | 1080 x 2400 pixels, 6.67 inches (~395 ppi pixel density)
 
 ### Cameras
@@ -31,63 +38,41 @@ Display | 1080 x 2400 pixels, 6.67 inches (~395 ppi pixel density)
 Module      | Quad camera
 Main (wide) cam | 64MP, f/1.9, 1/1.73", 0.8µm, PDAF
 Ultrawide cam |  13 MP, f/2.2, 119˚, 1.0µm
-Selfie cam  | Resolution	20 Mpx
-Sensor	Samsung S5K3T2
-Type	CMOS
-Aperture	ƒ/ 2.2
-Pixel size	1.60 µm
-Pixel Binning	1-4 (2x2)
-Sensor size	1/3.4
-Macro cam   | Resolution
-2 Mpx
-Sensor
-Unknown
-Type
---
-Aperture
-ƒ/ 2.4
-Pixel size
-1.75 µm
-Depth cam   | Resolution
-2 Mpx
-Sensor
-Unknown
-Type
---
-Aperture
-ƒ/ 2.4
-Pixel size
-1.75 µm
+Selfie cam  | 
+Macro cam   | 
+Depth cam   | 
+
 
 
 
 ### Body
-Syntax      | Description 
+Syntax      | Description
 -----------:|:-------------------------
 Lorem Ipsum | Lorem Ipsum
 
 ### Comms
-Syntax      | Description 
+Syntax      | Description
 -----------:|:-------------------------
 Lorem Ipsum | Lorem Ipsum
 
 ### Sound
-Syntax      | Description 
+Syntax      | Description
 -----------:|:-------------------------
 Lorem Ipsum | Lorem Ipsum
 
 ### GSM and etc
-Syntax      | Description 
+Syntax      | Description
 -----------:|:-------------------------
 Lorem Ipsum | Lorem Ipsum
 
 ### OS
-Syntax      | Description 
+Syntax      | Description
 ----------:|:-------------------------
 Shipped OS | Android 10 MIUI 12
 Up to      | Android 11 MIUI 12.5.x
 
 ### Sensors
+Syntax      | Description
 -----------:|:-------------------------
 Lorem Ipsum | Lorem Ipsum
 
