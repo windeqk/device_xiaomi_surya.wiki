@@ -12,3 +12,11 @@ Here you can read about this interesting phone.
 * [Developent](https://github.com/windeqk)
 * [Guides](https://github.com/windeqk)
 * [Curiosities](https://github.com/windeqk)
+
+## To do list
+- [x] Make wiki
+- [x] Write "core" wiki
+- [ ] Complete all files
+- [ ] Create a separate page for cameras
+- [ ] Make wiki in Polish lang
+- [ ] Rebase all
