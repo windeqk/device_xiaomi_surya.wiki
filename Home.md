@@ -8,7 +8,7 @@ This Wiki is still in [WiP](https://en.wikipedia.org/wiki/Work_in_process), you'
 * [Polish-WiP](https://en.m.wikipedia.org/wiki/HTTP_404)
 
 ## Table of content
-* [Specs](github.com/windeqk/device_xiaomi_surya/wiki/specs_en)
+* [Specs](https://github.com/windeqk/device_xiaomi_surya/wiki/specs_en)
 * [Developent](https://github.com/windeqk)
 * [Guides](https://github.com/windeqk)
 * [Curiosities](https://github.com/windeqk)
