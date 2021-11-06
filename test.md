@@ -15,5 +15,5 @@ Here's a sentence with a footnote. [^1]
 - [ ] Update the website
 - [ ] Contact the media
 
-	term
+term
 : definition
