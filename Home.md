@@ -17,6 +17,7 @@ Here you can read about this interesting phone.
 - [x] Make wiki
 - [x] Write "core" wiki
 - [ ] Complete all files
-- [ ] Create a separate page for cameras
+- [ ] Create a separate page for cameras, wifi
 - [ ] Make wiki in Polish lang
 - [ ] Rebase all
+- [ ] Karna vs Surya comparison
